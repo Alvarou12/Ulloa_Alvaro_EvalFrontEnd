@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestPro - Calculadora de Portafolio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>InvestPro</h1>
+            <p>Simulador de Portafolio de Inversión</p>
+        </header>
+
+        <form id="portfolioForm">
+            <div class="form-group">
+                <label for="cliente">Nombre del Cliente</label>
+                <input type="text" id="cliente" required placeholder="Juan Pérez">
+            </div>
+
+            <div class="form-group">
+                <label for="capital">Capital Total a Invertir ($)</label>
+                <input type="number" id="capital" min="1" required placeholder="5000000">
+            </div>
+
+            <h3>Distribución del Portafolio</h3>
+            
+            <!-- Instrumento 1 -->
+            <div class="instrumento">
+                <input type="text" class="nombre" value="Acciones nacionales" required>
+                <input type="number" class="porcentaje" value="30", min="0" max="100" required>
+                <input type="number" class="rentabilidad" value="12" min="-20" max="50" required>
+            </div>
+
+            <!-- Instrumento 2 -->
+            <div class="instrumento">
+                <input type="text" class="nombre" value="Bonos corporativos" required>
+                <input type="number" class="porcentaje" value="25" min="0" max="100" required>
+                <input type="number" class="rentabilidad" value="5" min="-20" max="50" required>
+            </div>
+
+            <!-- Instrumento 3 -->
+            <div class="instrumento">
+                <input type="text" class="nombre" value="Fondo mutuo conservador" required>
+                <input type="number" class="porcentaje" value="30" min="0" max="100" required>
+                <input type="number" class="rentabilidad" value="3" min="-20" max="50" required>
+            </div>
+
+            <!-- Instrumento 4 -->
+            <div class="instrumento">
+                <input type="text" class="nombre" value="Depósito a plazo" required>
+                <input type="number" class="porcentaje" value="15" min="0" max="100" required>
+                <input type="number" class="rentabilidad" value="2" min="-20" max="50" required>
+            </div>
+
+            <button type="button" id="calcularBtn">Calcular Portafolio</button>
+        </form>
+
+        <div id="resultado" class="resultado oculto"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
